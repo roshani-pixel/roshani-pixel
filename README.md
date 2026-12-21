@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi there! 👋 I'm Roshani
 
-<!--
-**roshani-pixel/roshani-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌸 Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm a student passionate about technology, programming, and learning new things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 About Me
+
+- 🎓 Currently learning new technologies.
+- 💻 Interested in software development.
+- 🔍 Exploring programming and development.
+- 🤝 Open to collaboration and learning.
+
+🛠️ Skills & Technologies
+
+- Programming: C, C++, Java, Python
+- Web Development: HTML, CSS, JavaScript
+- Tools: Git, GitHub, VS Code
+
+🎯 My Goals
+
+- Improve my technical skills.
+- Build creative projects.
+- Gain practical experience.
+- Keep learning and growing.
+
+📫 Connect With Me
+
+- GitHub: "@roshani-pixel" (https://github.com/roshani-pixel)
+
+---
+
+✨ Learning something new every day!
