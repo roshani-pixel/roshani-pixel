@@ -2,14 +2,15 @@ Hi there! 👋 I'm Roshani
 
 🌸 Welcome to my GitHub profile!
 
-I'm a student passionate about technology, programming, and learning new things.
+I'm a Final-Year Student interested in Web Development and Software Testing. I enjoy learning new technologies, exploring different tools, and improving my technical skills.
 
 🌱 About Me
 
-- 🎓 Currently learning new technologies.
-- 💻 Interested in software development.
-- 🔍 Exploring programming and development.
-- 🤝 Open to collaboration and learning.
+- 🎓 Final-Year Student.
+- 💻 Interested in Web Development.
+- 🧪 Exploring Software Testing.
+- 🔍 Always eager to learn new technologies.
+- 🤝 Open to collaboration and new opportunities.
 
 🛠️ Skills & Technologies
 
@@ -30,4 +31,4 @@ I'm a student passionate about technology, programming, and learning new things.
 
 ---
 
-✨ Learning something new every day!
+✨ Learning, exploring, and growing every day!
